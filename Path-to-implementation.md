@@ -9,3 +9,10 @@ Initializing the design of the lvlmind application:
 * 21/10/2023: 
   > Fixed issue with the statement of specifications 
   > Dependency issues resolved
+  
+***
+> Addition of a new contributor to the repository: Fiatoa
+  >> Creation of two branches Fiatoa and Josoa (Designating each contributor)
+  >>  Detecting an error onThe Login page, finding a solution
+  >  00:25 - Fixed
+* 22/10/2023
