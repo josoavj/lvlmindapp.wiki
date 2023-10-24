@@ -15,4 +15,5 @@ Initializing the design of the lvlmind application:
   >> Creation of two branches Fiatoa and Josoa (Designating each contributor)
   >>  Detecting an error onThe Login page, finding a solution
   >  00:25 - Fixed
-* 22/10/2023
+* 22/10/2023 to 24/10/2023
+ > Welcomepage, Presentation and Login Page done
